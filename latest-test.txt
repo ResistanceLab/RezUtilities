@@ -1,4 +1,4 @@
-RezUtilities.Test.v1.57
-https://github.com/ResistanceLab/RezUtilities/releases/download/RezUtilities.Test.v1.57/RezUtilities.Test.v1.57.dll
-c53097601951df208b9a1351f94528620b0a44579a18c2144f455efe190a2fbd
-Add Rampancy to the disabled-character list
+RezUtilities.Test.v1.58
+https://github.com/ResistanceLab/RezUtilities/releases/download/RezUtilities.Test.v1.58/RezUtilities.Test.v1.58.dll
+b9086e3ce25fa1b21230c7f8f483262cee32c7488c4f66f691785c51ddc64202
+Salvage: catch native SalvagePanelAdd crash (AccessViolationException)
